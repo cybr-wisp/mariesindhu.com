@@ -1,0 +1,66 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Marie Sindhu — CS + Math</title>
+<style>
+@font-face{font-family:PortfolioNeue;src:local("Helvetica Neue Medium"),local("HelveticaNeue-Medium");font-weight:500}
+@font-face{font-family:PortfolioNeue;src:local("Helvetica Neue Bold"),local("HelveticaNeue-Bold");font-weight:700}
+nav,#loader,h1{font-family:PortfolioNeue,"Helvetica Neue",Helvetica,Arial,sans-serif}
+nav,#loader{font-weight:500}h1 b{font-weight:700}
+
+*{box-sizing:border-box}body{--blue:#263bc3;--paper:white;--ink:#090909;--line:#d8d8dd;margin:0;background:var(--paper);color:var(--ink);font:16px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.055em}body.dark{--blue:#99abff;--paper:#090b14;--ink:white;--line:#36384a}button,a{font:inherit;letter-spacing:inherit;color:inherit;text-decoration:none;background:none;border:none;padding:0;cursor:pointer}button:hover,a:hover{color:var(--blue)}header,nav,footer,aside{display:flex;justify-content:space-between;align-items:center}header{padding:28px 3.5%;position:relative;height:96px}nav{gap:22px}svg{display:block;width:100%}main{text-align:center;padding:clamp(56px,9vh,150px) 0 40px}p{color:var(--blue);margin:0}h1{font-size:clamp(40px,6.3vw,96px);line-height:.87;letter-spacing:-.092em;margin:16px 0 32px;font-weight:700}h1 span:last-child b:after{content:'';display:inline-block;background:var(--blue);height:.76em;width:.05em;margin-left:.055em;vertical-align:-.02em;}
+h1 span{display:block;overflow:hidden;padding:.09em 0;margin:-.09em 0}
+#loader{position:fixed;inset:0;z-index:10;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--paper);color:var(--blue);font-size:15px;letter-spacing:-.035em}
+@media(prefers-reduced-motion:no-preference){
+html:not(:has(:target)) #loader{display:flex;animation:leave .32s 1.65s ease forwards}
+#loader span{width:min(260px,68vw);height:6px;border:1px solid currentColor;border-radius:99px;padding:1px}
+#loader span::before{content:"";display:block;height:100%;background:currentColor;border-radius:inherit;animation:progress 1.5s cubic-bezier(.35,.1,.22,1) both}
+@keyframes progress{from{width:0}to{width:100%}}
+@keyframes leave{to{opacity:0;visibility:hidden}}
+}
+#notes{border-block:1px solid var(--line);width:min(92%,1050px);margin:0 auto 36px}
+summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;color:var(--blue);padding:24px 0;font-size:clamp(24px,3vw,42px);letter-spacing:-.065em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'↘'}details[open] summary:after{content:'↑'}
+section.note{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:20px}
+.note p{color:inherit;line-height:1.5;letter-spacing:-.02em;max-width:62ch}
+.note h2{margin:0 0 10px}
+@media(max-width:720px){section.note{display:block}.note p{margin-top:12px}}
+#work{display:grid;width:min(92%,1050px);margin:18px auto 32px;grid-template-columns:repeat(3,1fr);gap:20px;scroll-margin:20px}article{text-align:left}.tile{border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;padding:16px;aspect-ratio:1.08;width:100%;transition:.3s}.tile:hover{border-color:var(--blue)}aside,small{font:10px monospace;letter-spacing:0}.tile svg{height:76%;color:var(--blue);transition:.6s}.tile:hover svg{transform:scale(1.1) rotate(6deg)}h2{font-size:23px;letter-spacing:-.065em;margin:12px 0 6px;display:flex;justify-content:space-between}small{word-spacing:4px}footer{padding:20px 4%}dialog{background:var(--paper);color:inherit;width:min(90%,440px);border:1px solid var(--line);padding:32px;line-height:1.5;letter-spacing:-.025em}dialog::backdrop{background:#10143b44}dialog button{float:right}dialog a{display:block;margin-top:20px;color:var(--blue)}
+@media(max-width:720px){header{font-size:13px}nav{gap:8px}main{padding-top:65px;font-size:14px}h1{font-size:10.9vw}#work{grid-template-columns:1fr;width:88%;gap:32px}main>p{padding:0 15px}small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+header{padding:0 3%;height:80px;font-size:18px}
+nav{gap:26px}nav :is(a,button):is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:5px;color:inherit}
+@media(max-width:720px){header{font-size:clamp(12px,3.3vw,16px)}nav{gap:1.8vw}}
+@media(max-width:365px){header{flex-direction:column;justify-content:center;gap:12px}nav{gap:20px}}
+</style>
+<body><div id="loader" role="status">loading portfolio...<span aria-hidden="true"></span></div><header><nav><a href="#">(home)</a><a href="#work">(projects)</a><button id="bio">(about me)</button></nav>
+<nav><a href="https://www.linkedin.com/in/maryamsindhu">(linkedin)</a><a href="resume.html">(resume)</a><button id="mode">(light)</button></nav></header>
+<main><p>marie sindhu · cs + math @ uOttawa · ottawa, canada</p><h1><span><b>i build software for</b></span><span><b>complex problems</b></span></h1><a href="#work">explore my work<br><span style="color:var(--blue);font-size:24px">↓</span></a><section id="work"></section><p>incoming ml @ <b>kinaxis</b> · previously swe @ <b>nokia</b></p></main>
+<details id="notes"><summary>access the field notes</summary></details>
+<footer><a href="#">(back to top ↑)</a><a href="https://github.com/cybr-wisp">(github ↗)</a></footer>
+<dialog id="info"><button onclick="info.close()">(close)</button><h2></h2><p></p><a href="https://github.com/cybr-wisp">github ↗</a></dialog>
+<script>
+const loader=document.getElementById('loader')
+loader.addEventListener('animationend',e=>{if(e.animationName==='leave')loader.remove()})
+if(location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches)loader.remove()
+document.addEventListener('keydown',()=>loader.remove(),{once:true})
+loader.addEventListener('click',()=>loader.remove())
+const $=s=>document.querySelector(s),info=$('#info'),work=$('#work');
+function show(name,description){info.querySelector('h2').textContent=name;info.querySelector('p').textContent=description;info.showModal()}
+$('#bio').onclick=()=>show('Marie Sindhu','I study computer science at the University of Ottawa. I’m interested in how mathematics shapes software, from low-latency networks at Nokia to machine learning at Kinaxis.')
+$('#mode').onclick=e=>e.target.textContent=document.body.classList.toggle('dark')?'(dark)':'(light)'
+const projects=[
+['Entropic','PREDICTION MARKETS · MARKET DATA','How can we compare prices across Polymarket and Kalshi when the contracts use different settlement rules?','When do two contracts describe the same event?','Suppose one contract settles on an election call and another waits for certification. A recount could leave one settled and the other open. Before comparing prices, I’d match the resolution source, cutoff time and rules for disputed outcomes.'],
+['InferenceMM','MARKET MAKING · SIMULATION','A market-making simulator for studying how a trader adjusts quotes as orders arrive and inventory changes.','What happens after a fill?','A bid fills at $99.99 when the midpoint is $100. A second later the midpoint is $99.96. That one-cent edge has turned into a three-cent loss on paper. I’d track this change at several intervals to see when a strategy tends to trade just before prices move against it.'],
+['ODDS','OCAML · PYTHON · BAYESIAN INFERENCE','Optimal Decisions Under Discrete Stochasticity explores how much to pay for information before bidding in a second-price auction.','When is another signal worth buying?','Suppose a signal costs $2 and raises expected auction profit from $8 to $9.50. With one decision left, buying it loses $0.50 in expectation. With several decisions left, the signal might also help decide whether to buy the next one. That extra option belongs in the calculation.']]
+projects.forEach(([name,tags,desc,title,note],k)=>{
+$('#notes').insertAdjacentHTML('beforeend','<section class="note"><div><small>0'+(k+1)+' / '+name+'</small></div><div><h2>'+title+'</h2><p>'+note+'</p></div></section>')
+let art=''
+for(let i=0;i<42;i++){
+let t=i/41,a=t*Math.PI*2
+art+=k===0?'<rect x="-55" y="-55" width="110" height="110" transform="translate('+(85*t-42)+' '+(23-46*t)+') rotate('+(90*t)+')"/>':k===1?'<path d="M-120 '+(40*t+23)+' C-65 '+(-155+215*t)+' -45 '+(140-330*t)+' 10 '+(20-78*t)+' S80 '+(-150+290*t)+' 120 '+(-35+40*t)+'"/>':'<ellipse rx="77" ry="30" transform="rotate('+(180*t)+') translate('+(18*Math.cos(3*a))+' 0)"/>'
+}
+let el=document.createElement('article')
+el.innerHTML='<button class="tile" aria-label="Open '+name+'"><aside>PROJECT 0'+(k+1)+'<span>2026</span></aside><svg viewBox="-140 -105 280 210" fill="none" stroke="currentColor" stroke-width=".85">'+art+'</svg><h2>'+name+'<span>↗</span></h2></button><div style="margin-top:12px"><small>'+tags+'</small></div>'
+el.querySelector('button').onclick=()=>show(name,desc);work.append(el)
+})
+if(location.hash==='#notes')$('#notes').open=true
+</script></html>
