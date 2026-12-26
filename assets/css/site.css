@@ -999,3 +999,12 @@ header {
 .tech .icon-tensorflow {
   --logo: url(data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGVuc29yRmxvdzwvdGl0bGU+PHBhdGggZD0iTTEuMjkyIDUuODU2TDExLjU0IDB2MjRsLTQuMDk1LTIuMzc4VjcuNjAzbC02LjE2OCAzLjU2NC4wMTUtNS4zMXptMjEuNDMgNS4zMTFsLS4wMTQtNS4zMUwxMi40NiAwdjI0bDQuMDk1LTIuMzc4VjE0Ljg3bDMuMDkyIDEuNzg4LS4wMTgtNC42MTgtMy4wNzQtMS43NTZWNy42MDNsNi4xNjggMy41NjR6Ii8+PC9zdmc+);
 }
+
+/* Writing */
+.writing-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: clamp(32px, 5vw, 80px);
+  padding-top: 15px;
+}
+.writing-grid h3.meta { color: var(--blue); margin: 0 0 18px; font-size: 12px; }
