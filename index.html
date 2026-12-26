@@ -19,6 +19,281 @@
           ><a href="resume.html">(résumé)</a>
         </nav>
       </header>
+      <section tabindex="-1" class="case" id="odds">
+        <div class="casebar">
+          <span class="meta">Project notes</span
+          ><span class="meta">01 / 05</span>
+        </div>
+        <div class="spread">
+          <div>
+            <div class="meta">Mathematical research · Planned</div>
+            <h1>ODDS<b>.</b></h1>
+            <p class="serif">The price of knowing</p>
+            <p>
+              When is one more observation worth paying for before an auction?
+            </p>
+            <small>Bayesian decisions · OCaml · Python</small>
+          </div>
+          <figure>
+            <div class="meta">Fig. 01 / Interactive illustration</div>
+            <svg
+              viewBox="0 0 400 205"
+              role="img"
+              aria-label="Prior and posterior densities"
+            ></svg>
+            <figcaption>Prior and posterior densities</figcaption>
+            <label
+              >Signal precision
+              <input type="range" min="0" max="100" value="50"
+            /></label>
+          </figure>
+        </div>
+        <div class="notes">
+          <div>
+            <h3>Core idea</h3>
+            <p>
+              A bidder can buy a signal, update a belief about the item’s value,
+              then decide whether to stop or pay for another signal.
+            </p>
+          </div>
+          <div>
+            <h3>How to test it</h3>
+            <p>
+              Compare the expected payoff of bidding now with the expected
+              payoff after observing a signal, minus its cost. The proposed
+              experiment compares fixed sampling, greedy acquisition and an
+              optimal stopping policy.
+            </p>
+          </div>
+        </div>
+        <div class="casebar">
+          <a href="#engineering">← All projects</a
+          ><small>Illustrative data only</small
+          ><a href="#entropic">Next project · Entropic →</a>
+        </div>
+      </section>
+      <section tabindex="-1" class="case" id="entropic">
+        <div class="casebar">
+          <span class="meta">Project notes</span
+          ><span class="meta">02 / 05</span>
+        </div>
+        <div class="spread">
+          <div>
+            <div class="meta">Market microstructure · Planned</div>
+            <h1>Entropic<b>.</b></h1>
+            <p class="serif">One event, two prices</p>
+            <p>
+              When two prediction markets disagree, how much of the gap survives
+              execution?
+            </p>
+            <small>Polymarket · Kalshi · Order books</small>
+          </div>
+          <figure>
+            <div class="meta">Fig. 02 / Interactive illustration</div>
+            <svg
+              viewBox="0 0 400 205"
+              role="img"
+              aria-label="Two illustrative offer ladders"
+            ></svg>
+            <figcaption>Two illustrative offer ladders</figcaption>
+            <label
+              >Order size <input type="range" min="0" max="100" value="50"
+            /></label>
+          </figure>
+        </div>
+        <div class="notes">
+          <div>
+            <h3>Core idea</h3>
+            <p>
+              A displayed price gap can disappear once a buyer needs more
+              contracts than the best offer can fill. Resolution rules can also
+              differ across venues.
+            </p>
+          </div>
+          <div>
+            <h3>How to test it</h3>
+            <p>
+              Match contracts by outcome and settlement terms. Align quotes in
+              time, then compare volume-weighted prices at several order sizes
+              after fees.
+            </p>
+          </div>
+        </div>
+        <div class="casebar">
+          <a href="#engineering">← All projects</a
+          ><small>Illustrative data only</small
+          ><a href="#vanguard-x">Next project · Vanguard-X →</a>
+        </div>
+      </section>
+      <section tabindex="-1" class="case" id="vanguard-x">
+        <div class="casebar">
+          <span class="meta">Project notes</span
+          ><span class="meta">03 / 05</span>
+        </div>
+        <div class="spread">
+          <div>
+            <div class="meta">Distributed systems</div>
+            <h1>Vanguard-X<b>.</b></h1>
+            <p class="serif">Following a report through a queue</p>
+            <p>
+              How does a burst of incoming reports change the time each report
+              spends waiting?
+            </p>
+            <small>Java · Kafka · Redis · Protobuf</small>
+          </div>
+          <figure>
+            <div class="meta">Fig. 03 / Interactive illustration</div>
+            <svg
+              viewBox="0 0 400 205"
+              role="img"
+              aria-label="Queued reports over time"
+            ></svg>
+            <figcaption>Queued reports over time</figcaption>
+            <label
+              >Burst intensity <input type="range" min="0" max="100" value="50"
+            /></label>
+          </figure>
+        </div>
+        <div class="notes">
+          <div>
+            <h3>Core idea</h3>
+            <p>
+              A queue grows whenever reports arrive faster than workers can
+              process them. Even after traffic returns to normal, the backlog
+              takes time to drain.
+            </p>
+          </div>
+          <div>
+            <h3>How to test it</h3>
+            <p>
+              Track arrival, processing and completion times separately. Compare
+              sustained throughput with tail latency while varying burst size.
+            </p>
+          </div>
+        </div>
+        <div class="casebar">
+          <a href="#engineering">← All projects</a
+          ><small>Illustrative data only</small
+          ><a href="#aurora-borealis">Next project · Aurora Borealis →</a>
+        </div>
+      </section>
+      <section tabindex="-1" class="case" id="aurora-borealis">
+        <div class="casebar">
+          <span class="meta">Project notes</span
+          ><span class="meta">04 / 05</span>
+        </div>
+        <div class="spread">
+          <div>
+            <div class="meta">State estimation</div>
+            <h1>Aurora Borealis<b>.</b></h1>
+            <p class="serif">Finding a path through noise</p>
+            <p>
+              How can a filter recover a trajectory from imperfect observations?
+            </p>
+            <small>Python · C++ · EKF · UKF</small>
+          </div>
+          <figure>
+            <div class="meta">Fig. 04 / Interactive illustration</div>
+            <svg
+              viewBox="0 0 400 205"
+              role="img"
+              aria-label="Reference path and noisy samples"
+            ></svg>
+            <figcaption>Reference path and noisy samples</figcaption>
+            <label
+              >Sensor noise <input type="range" min="0" max="100" value="50"
+            /></label>
+          </figure>
+        </div>
+        <div class="notes">
+          <div>
+            <h3>Core idea</h3>
+            <p>
+              An extended Kalman filter approximates nonlinear dynamics around a
+              current estimate. An unscented filter propagates a set of
+              representative points instead.
+            </p>
+          </div>
+          <div>
+            <h3>How to test it</h3>
+            <p>
+              Compare both filters on the same trajectory and noise sequence.
+              Measure tracking error near turns separately from error on
+              straight segments.
+            </p>
+          </div>
+        </div>
+        <div class="casebar">
+          <a href="#engineering">← All projects</a
+          ><small>Illustrative data only</small
+          ><a href="#paratrace">Next project · ParaTrace →</a>
+        </div>
+      </section>
+      <section tabindex="-1" class="case" id="paratrace">
+        <div class="casebar">
+          <span class="meta">Project notes</span
+          ><span class="meta">05 / 05</span>
+        </div>
+        <div class="spread">
+          <div>
+            <div class="meta">Language model evaluation</div>
+            <h1>ParaTrace<b>.</b></h1>
+            <p class="serif">
+              What changes when a model rewrites a transcript?
+            </p>
+            <p>
+              I built a Python pipeline to test whether language models preserve
+              the linguistic patterns that classifiers rely on in clinical
+              transcripts.
+            </p>
+            <small>Python · NLP · Model evaluation</small>
+          </div>
+          <figure>
+            <div class="meta">Classification scores · Illustrative example</div>
+            <svg
+              viewBox="0 0 400 205"
+              role="img"
+              aria-label="Original and rewritten scores for six simulated transcripts"
+            ></svg>
+            <figcaption>
+              ○ Original &nbsp; · &nbsp; ● Rewrite &nbsp; · &nbsp; Dashed line =
+              threshold
+            </figcaption>
+            <label
+              >Threshold <output></output
+              ><input
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Classification threshold"
+            /></label>
+          </figure>
+        </div>
+        <div class="notes">
+          <div>
+            <h3>Method</h3>
+            <p>
+              I paired each rewrite with its source transcript and compared
+              linguistic markers across the pair. This let me trace changes in
+              classification back to changes in wording.
+            </p>
+          </div>
+          <div>
+            <h3>Reading the chart</h3>
+            <p>
+              Each row pairs the scores for one transcript. Move the threshold
+              to see when the original and its rewrite fall on opposite sides of
+              the decision boundary.
+            </p>
+          </div>
+        </div>
+        <div class="casebar">
+          <a href="#engineering">← All projects</a
+          ><small>Illustrative data only</small
+          ><a href="#odds">Next project · ODDS →</a>
+        </div>
+      </section>
       <section class="hero">
         <div class="intro">
           <h1 class="greeting" aria-label="Hi, I’m Marie.">
@@ -83,5 +358,6 @@
       </nav>
     </footer>
     <script defer src="assets/js/cover.js"></script>
+    <script defer src="assets/js/projects.js"></script>
   </body>
 </html>
