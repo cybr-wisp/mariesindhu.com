@@ -1008,3 +1008,18 @@ header {
   padding-top: 15px;
 }
 .writing-grid h3.meta { color: var(--blue); margin: 0 0 18px; font-size: 12px; }
+.essay { border-top: 1px solid var(--line); }
+.essay summary {
+  display: grid;
+  grid-template-columns: 2rem 1fr auto;
+  gap: 12px;
+  padding: 21px 0;
+  list-style: none;
+  cursor: pointer;
+}
+.essay summary::-webkit-details-marker { display: none; }
+.essay .number { color: var(--muted); font-size: 12px; padding-top: 5px; letter-spacing: .05em; }
+.essay strong { font-size: clamp(21px,1.6vw,26px); letter-spacing: -.05em; line-height: 1.15; transition: color .3s; }
+.essay em { display: block; color: var(--blue); font: italic 16px/1.4 Georgia,serif; margin: 6px 0; }
+.writing-grid p, .essay .abstract { display: block; font-size: 16px; line-height: 1.5; color: var(--muted); }
+.essay p { margin: -6px 28px 22px 44px; color: var(--ink); }
