@@ -1026,3 +1026,6 @@ header {
 .essay-arrow { color: var(--blue); font-size: 21px; transition: transform .3s; }
 .essay[open] .essay-arrow { transform: rotate(90deg); }
 .essay summary:is(:hover,:focus-visible) strong, .essay[open] strong { color: var(--blue); }
+.review-logo { display: flex; align-items: center; justify-content: space-between; background: #182235; color: white; padding: 32px 7%; margin-bottom: 16px; transition: background .3s; }
+.review-logo img { width: 80%; height: auto; }
+.review-logo:is(:hover,:focus-visible) { background: var(--blue); color: white; }
