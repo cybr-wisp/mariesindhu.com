@@ -1023,3 +1023,6 @@ header {
 .essay em { display: block; color: var(--blue); font: italic 16px/1.4 Georgia,serif; margin: 6px 0; }
 .writing-grid p, .essay .abstract { display: block; font-size: 16px; line-height: 1.5; color: var(--muted); }
 .essay p { margin: -6px 28px 22px 44px; color: var(--ink); }
+.essay-arrow { color: var(--blue); font-size: 21px; transition: transform .3s; }
+.essay[open] .essay-arrow { transform: rotate(90deg); }
+.essay summary:is(:hover,:focus-visible) strong, .essay[open] strong { color: var(--blue); }
