@@ -530,15 +530,43 @@
               <h2>Writing.</h2>
               <span class="meta">Notes &amp; essays</span>
             </div>
-            <div class="entries">
-              <article class="entry">
-                <h3>Technical writing</h3>
-                <!-- Add published blog links here. -->
-                <p>
-                  I’m interested in how engineers measure model reliability and
-                  diagnose performance problems in distributed systems.
-                </p>
-              </article>
+            <div class="writing-grid">
+              <div>
+                <h3 class="meta">Technical writing · Upcoming essays</h3>
+                <details class="essay">
+                  <summary>
+                    <span class="number">001</span>
+                    <span><strong>The Mathematics of Knowing When to Stop</strong>
+                      <em>Probability · Optimal stopping · Python</em>
+                      <span class="abstract">An investigation into why rejecting approximately 37% of your options can be optimal in the classical secretary problem.</span>
+                    </span>
+                    <span class="essay-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span>
+                  </summary>
+                  <p>Suppose you know how many candidates will arrive, their order is random, and you can’t call anyone back. How close does a Python simulation get to the theoretical cutoff of 1/e as the pool grows?</p>
+                </details>
+                <details class="essay">
+                  <summary>
+                    <span class="number">002</span>
+                    <span><strong>Why Average Latency Is Misleading</strong>
+                      <em>Systems · Performance · C++</em>
+                      <span class="abstract">What happens when a system performs beautifully for most requests and terribly for the rest?</span>
+                    </span>
+                    <span class="essay-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span>
+                  </summary>
+                  <p>Imagine 98 requests take 1 ms each and two take 451 ms each. The mean is just 10 ms. What would a latency histogram reveal about those two slow requests?</p>
+                </details>
+                <details class="essay">
+                  <summary>
+                    <span class="number">003</span>
+                    <span><strong>The Geometry of Gradient Descent</strong>
+                      <em>Machine learning · Linear algebra · Optimization</em>
+                      <span class="abstract">Exploring how curvature influences the path an optimizer takes.</span>
+                    </span>
+                    <span class="essay-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span>
+                  </summary>
+                  <p>Picture a long, narrow valley. A step small enough to stay inside its steep walls can barely move you along the valley floor. How does rescaling the axes change that path?</p>
+                </details>
+              </div>
               <article class="entry">
                 <h3>Reading &amp; interviews</h3>
                 <p>
