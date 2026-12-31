@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing — Marie Sindhu</title>
+<style>html{background:#fff}body{margin:0;background:white;color:black;display:grid;place-items:center;min-height:100vh;min-height:100svh;font-size:15.3px;line-height:1.5}main{margin:2rem 10vw;max-width:31em}h1{font-size:2em;line-height:1.1;margin:0 0 .55em}ol{padding:0;margin:0;list-style:none;line-height:1.45}li span{display:inline-block;width:2em}a:any-link,a:visited,a:hover,a:focus,a:active,nav{color:#002fa7}@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:none;opacity:0}
+ ::view-transition-new(root){animation:page-in 120ms ease-out both}
+ @keyframes page-in{from{opacity:0}to{opacity:1}}
+}</style>
+<main><h1>Writing</h1><p><a id="field" href="field-notes.html">On designing this website</a></p><div>I’m working on a series of interviews with writers about technology and literature.</div><p><a href="index.html">Back to contents</a></p></main><script>
+document.getElementById('field').addEventListener('click',function(e){
+ if(e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+ e.preventDefault();
+ setTimeout(()=>location.assign(this.href),200);
+});
+</script></html>
