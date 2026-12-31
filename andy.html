@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andy’s Afternoon Amble · Marie Sindhu</title>
+<style>html{background:#fff}body{margin:0;background:white;color:black;display:grid;place-items:center;min-height:100vh;min-height:100svh;font-size:15.3px;line-height:1.5}main{margin:2rem 10vw;max-width:31em}h1{font-size:2em;line-height:1.1;margin:0 0 .55em}ol{padding:0;margin:0;list-style:none;line-height:1.45}li span{display:inline-block;width:2em}a:any-link,a:visited,a:hover,a:focus,a:active,nav{color:#002fa7}@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ ::view-transition-old(root){animation:none;opacity:0}
+ ::view-transition-new(root){animation:page-in 120ms ease-out both}
+ @keyframes page-in{from{opacity:0}to{opacity:1}}
+}
+main{width:min(88vw,34em);margin:4rem auto;font-size:17px;line-height:1.55}
+nav,small,summary{font-size:14px}nav{margin-bottom:2.4rem}small{color:#666;font-style:italic}
+h1{font-size:2.35em}h2{font-size:1.28em;line-height:1.2;margin:.35em 0}
+article{margin:2em 0}p{margin:.65em 0}summary{cursor:pointer;color:#002fa7;text-decoration:underline}
+a:hover{text-decoration-thickness:2px}figure{margin:1.5em 0}img{display:block;width:100%;height:auto;cursor:zoom-in}
+figcaption{font-size:14px;margin-top:.6em;color:#555}main.wide{width:min(92vw,64em)}
+.wide p,.wide details{max-width:37em}details{margin-top:1em}
+</style>
+<main class="wide"><nav><a href="index.html">Contents</a> &nbsp; / &nbsp; <a href="proofs.html">Mathematical Proofs</a></nav><h1>Andy’s Afternoon Amble</h1><small>Jane Street · August 2026 &nbsp; / &nbsp; Probability and symmetry</small>
+<p>Andy knows his home tile. On his usual route, every other hexagon borders home. On a flat floor, a step that should bring him home can land him somewhere unfamiliar.</p>
+<p><a href="https://www.janestreet.com/puzzles/andys-afternoon-amble-index/">Original problem</a> · <a href="andy.webp">Full-size manuscript</a></p>
+<figure><a href="andy.webp"><img src="andy.webp" alt="Two-column handwritten derivation with the tetrahedron and a six-tile ring. A corrected text version follows."></a>
+<figcaption><i>Correction to §2.</i> p₀ measures the chance of returning home without noticing the change. The probability of discovery is 1 − p₀.</figcaption></figure>
+<details><summary>Read the corrected derivation</summary>
+<p>Call the first tile after home state 0. Measure distance around the ring from there. Reflection pairs the two tiles at distance 1 and the two at distance 2, leaving four distinct states.</p>
+<p>Let pᵢ be the chance of reaching home before a red tile from state i. At state 0 one step leads home. At each other state one step leads to red. The two remaining steps stay on the ring.</p>
+<p>3p₀ = 1 + 2p₁<br>3p₁ = p₀ + p₂<br>3p₂ = p₁ + p₃<br>3p₃ = 2p₂</p>
+<p>Working back from the last equation gives p₂ = 3p₁/7 and p₁ = 7p₀/18. Substitution into the first equation gives 20p₀ = 9.</p>
+<p>Andy notices the change with probability 1 − 9/20 = <strong>11/20</strong>.</p></details>
+<p><small>Compare with <a href="https://www.janestreet.com/puzzles/andys-afternoon-amble-solution/">Jane Street’s solution</a>.</small></p></main></html>
