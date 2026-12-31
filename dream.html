@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>what do you dream about?</title>
+<style>
+body{margin:0;background:#fff;min-height:100vh;min-height:100dvh;display:grid;place-items:center}
+img,canvas{grid-area:1/1;display:block;width:min(60.69vw,clamp(361.25px,36.125vw,549.1px));height:auto;max-height:52.02vh;object-fit:contain}
+</style>
+</head>
+<body><img src="manhattan.webp" alt="A black-and-white view over Manhattan, with the Empire State Building rising above the hazy skyline.">
+<script>
+const photo = document.querySelector('img');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+async function reveal() {
+  if (motion.matches) return;
+  photo.style.visibility = 'hidden';
+  const surface = document.createElement('canvas');
+  try {
+    await photo.decode();
+    const duration = 2000;
+    if (motion.matches) return;
+    surface.setAttribute('aria-hidden','true');
+    surface.width = photo.naturalWidth;
+    surface.height = photo.naturalHeight;
+    const ctx = surface.getContext('2d');
+    const sample = document.createElement('canvas');
+    const small = sample.getContext('2d');
+    ctx.imageSmoothingEnabled = false;
+    const {width:w,height:h} = surface;
+    sample.width = 80;
+    sample.height = Math.round(80*h/w);
+    small.imageSmoothingQuality = 'high';
+    small.drawImage(photo,0,0,sample.width,sample.height);
+    photo.after(surface);
+    const start = performance.now();
+    const rows = sample.height;
+    let previous = -1;
+    while (!motion.matches) {
+      const elapsed = (await new Promise(requestAnimationFrame)) - start;
+      if (elapsed >= duration) break;
+      const row = 1 + Math.floor(Math.max(0,elapsed)/duration*(rows+3));
+      if (row === previous) continue;
+      previous = row;
+      const crisp = Math.round(Math.max(0,row-4)*h/rows);
+      const edge = Math.round(Math.min(rows,row)*h/rows);
+      if (edge > crisp) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0,crisp,w,edge-crisp);
+        ctx.clip();
+        ctx.drawImage(sample,0,0,w,h);
+        ctx.restore();
+      }
+      if (crisp) ctx.drawImage(photo,0,0,w,crisp,0,0,w,crisp);
+    }
+  } finally {
+    surface.remove();
+    photo.style.visibility = 'visible';
+  }
+}
+reveal().catch(()=>{});
+</script>
+</body></html>
